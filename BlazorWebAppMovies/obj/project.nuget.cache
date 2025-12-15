@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "9s1v2s7W3sQ=",
+  "success": true,
+  "projectFilePath": "/Users/habsa2war/dot/BlazorWebAppMovies/BlazorWebAppMovies.csproj",
+  "expectedPackageFiles": [
+    "/Users/habsa2war/.nuget/packages/microsoft.aspnetcore.app.internal.assets/10.0.1/microsoft.aspnetcore.app.internal.assets.10.0.1.nupkg.sha512"
+  ],
+  "logs": []
+}
